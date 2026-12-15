@@ -3,10 +3,17 @@ public class Main {
     public static void main(String[] args) {
 //        Operations.operationTypes();
 //        Operations.ifElseExamples();
-        Operations.whileExample();
+//        Operations.whileExample();
 //        Operations.switchExample();
 //        variablesInit();
 //        sayHello("Oleksandr");
+//        StringExamples.stringInit();
+//        StringExamples.stringEquality();
+//        StringExamples.stringMethods();
+//        System.out.println(StringExamples.hasLetter("Hello", 'H'));
+//        System.out.println(StringExamples.hasLetter("Hello", 'h'));
+        StringExamples.stringBuilderExample();
+
     }
 
     // модифікатор_доступу static final тип_повернення назва_метод(Тип_аргументу назва_аргументу, ...){
