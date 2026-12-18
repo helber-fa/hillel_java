@@ -12,8 +12,8 @@ public class Main {
 //        StringExamples.stringMethods();
 //        System.out.println(StringExamples.hasLetter("Hello", 'H'));
 //        System.out.println(StringExamples.hasLetter("Hello", 'h'));
-        StringExamples.stringBuilderExample();
-
+//        StringExamples.stringBuilderExample();
+        ArraysExample.workWithArrays();
     }
 
     // модифікатор_доступу static final тип_повернення назва_метод(Тип_аргументу назва_аргументу, ...){
